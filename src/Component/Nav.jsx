@@ -1,7 +1,7 @@
 import {Link} from 'react-router-dom'
 import { useState } from 'react';
 function Nav () {
-const [isOpen, setIsOpen] = useState(true);
+const [isOpen, setIsOpen] = useState(false);
 
     return(
         <>
@@ -15,7 +15,7 @@ const [isOpen, setIsOpen] = useState(true);
 
         {/* Hamburger button (visible below md) */}
         <button
-          onClick={() => setIsOpen(false)}
+          onClick={() => setIsOpen(!isOpen)}
           className="md:hidden text-white focus:outline-none"
         >
           <svg
