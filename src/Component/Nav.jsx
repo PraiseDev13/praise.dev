@@ -15,7 +15,7 @@ const [isOpen, setIsOpen] = useState(false);
 
         {/* Hamburger button (visible below md) */}
         <button
-          onClick={() => setIsOpen(!isOpen)}
+          onClick={() => setIsOpen(true)}
           className="md:hidden text-white focus:outline-none"
         >
           <svg
