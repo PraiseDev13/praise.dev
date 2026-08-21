@@ -11,7 +11,7 @@ function Nav () {
     </h1>
 
     {/* Show menu at small screens (≥640px) */}
-    <ul class="hidden sm:flex items-center gap-8 text-white font-medium">
+    <ul class="hidden sm:flex lg:flex xl:flex items-center gap-8 text-white font-medium">
       <li><Link to="/" class="hover:text-cyan-400">Home</Link></li>
       <li><Link to="/about" class="hover:text-cyan-400">About</Link></li>
       <li><Link to="/project" class="hover:text-cyan-400">Projects</Link></li>
