@@ -38,7 +38,7 @@ function Project () {
                
 
                 <h3 class="mt-6 text-3xl font-bold">
-                    Ecommerce website
+                    Business website
                 </h3>
 
                 <p class="mt-4 text-gray-400 leading-7">
@@ -47,6 +47,57 @@ function Project () {
   
                  <p class="mt-4 text-blue-900 leading-7">
                     <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/hhgv</a>
+                
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Livewire</span>
+                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
+                            <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Filament</span>
+                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
+                   
+                </div>
+              
+
+            </div>
+
+<div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
+
+               
+
+                <h3 class="mt-6 text-3xl font-bold">
+                    Blog website
+                </h3>
+
+                <p class="mt-4 text-gray-400 leading-7">
+                 this is an Blog website which user can upload and CRUD
+                </p>
+  
+                 <p class="mt-4 text-blue-900 leading-7">
+                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/blog</a>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Blade</span>
+                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
+                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
+                   
+                </div>
+            </div>
+            <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
+
+               
+
+                <h3 class="mt-6 text-3xl font-bold">
+                    Ecommerce website
+                </h3>
+
+                <p class="mt-4 text-gray-400 leading-7">
+                 this is an ecommerce website call B-Beauty is a ecommerce website.
+                </p>
+  
+                 <p class="mt-4 text-blue-900 leading-7">
+                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/B-Beauty</a>
                 </p>
                 <div class="mt-6 flex flex-wrap gap-2">
                     <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
@@ -55,9 +106,55 @@ function Project () {
                              <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
                    
                 </div>
-              
+              </div>
 
-            </div>
+              <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
+
+               
+
+                <h3 class="mt-6 text-3xl font-bold">
+                    CMS website
+                </h3>
+
+                <p class="mt-4 text-gray-400 leading-7">
+                    this is a customer mangement site
+                </p>
+  
+                 <p class="mt-4 text-blue-900 leading-7">
+                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/cms</a>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Blade</span>
+                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
+                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
+                   
+                </div>
+              </div>
+
+              <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
+
+               
+
+                <h3 class="mt-6 text-3xl font-bold">
+                    Church website
+                </h3>
+
+                <p class="mt-4 text-gray-400 leading-7">
+                    building a church website
+                </p>
+  
+                 <p class="mt-4 text-blue-900 leading-7">
+                    <a href="https://github.com/PraiseDev13/hhgv">Coming soon! </a>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">React</span>
+                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
+                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
+                   
+                </div>
+              </div>
             </div>
             </div>
 
