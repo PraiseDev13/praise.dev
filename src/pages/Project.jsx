@@ -46,7 +46,7 @@ function Project () {
                 </p>
   
                  <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/hhgv</a>
+                    <a href="https://tegiri-store.vercel.app/">https://tegiri-store.vercel.app/</a>
                 
                 </p>
                 <div class="mt-6 flex flex-wrap gap-2">
