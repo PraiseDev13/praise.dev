@@ -42,20 +42,17 @@ function Project () {
                 </h3>
 
                 <p class="mt-4 text-gray-400 leading-7">
-                 this is an ecommerce website call HHGV is a bussiness website.
+                 this is an business website 
                 </p>
   
                  <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://tegiri-store.vercel.app/">https://tegiri-store.vercel.app/</a>
+                    <a href="https://oruru-tejiri-store.vercel.app" target="blank">tejiri store</a>
                 
                 </p>
                 <div class="mt-6 flex flex-wrap gap-2">
-                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
-                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Livewire</span>
-                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
-                            <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Filament</span>
-                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
-                   
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">React</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind css</span>
+                          
                 </div>
               
 
@@ -66,19 +63,19 @@ function Project () {
                
 
                 <h3 class="mt-6 text-3xl font-bold">
-                    Blog website
+                    Bread website
                 </h3>
 
                 <p class="mt-4 text-gray-400 leading-7">
-                 this is an Blog website which user can upload and CRUD
+                 this is an bread website 
                 </p>
   
                  <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/blog</a>
+                    <a href="https://queenmealfood-h1ok.onrender.com" target="blank">Queen meal bread</a>
                 </p>
                 <div class="mt-6 flex flex-wrap gap-2">
                     <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
-                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Blade</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Livewire</span>
                           <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
                              <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
                    
@@ -89,63 +86,15 @@ function Project () {
                
 
                 <h3 class="mt-6 text-3xl font-bold">
-                    Ecommerce website
+                    Customer Mangement System Website
                 </h3>
 
                 <p class="mt-4 text-gray-400 leading-7">
-                 this is an ecommerce website call B-Beauty is a ecommerce website.
+              this is  an Cms website
                 </p>
   
                  <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/B-Beauty</a>
-                </p>
-                <div class="mt-6 flex flex-wrap gap-2">
-                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
-                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Livewire</span>
-                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
-                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
-                   
-                </div>
-              </div>
-
-              <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
-
-               
-
-                <h3 class="mt-6 text-3xl font-bold">
-                    CMS website
-                </h3>
-
-                <p class="mt-4 text-gray-400 leading-7">
-                    this is a customer mangement site
-                </p>
-  
-                 <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://github.com/PraiseDev13/hhgv">https://github.com/PraiseDev13/cms</a>
-                </p>
-                <div class="mt-6 flex flex-wrap gap-2">
-                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
-                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">Blade</span>
-                          <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">tailwind</span>
-                             <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">mysql</span>
-                   
-                </div>
-              </div>
-
-              <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
-
-               
-
-                <h3 class="mt-6 text-3xl font-bold">
-                    Church website
-                </h3>
-
-                <p class="mt-4 text-gray-400 leading-7">
-                    building a church website
-                </p>
-  
-                 <p class="mt-4 text-blue-900 leading-7">
-                    <a href="https://github.com/PraiseDev13/hhgv">Coming soon! </a>
+                    <a href="https://b-poster.vercel.app" target="blank">B-poster</a>
                 </p>
                 <div class="mt-6 flex flex-wrap gap-2">
                     <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">laravel</span>
@@ -155,6 +104,32 @@ function Project () {
                    
                 </div>
               </div>
+
+              <div class="rounded-3xl border border-slate-800 bg-slate-900 p-8 hover:border-cyan-400 transition">
+
+               
+
+                <h3 class="mt-6 text-3xl font-bold">
+                    Profilo website
+                </h3>
+
+                <p class="mt-4 text-gray-400 leading-7">
+                    this is a profilo website
+                </p>
+  
+                 <p class="mt-4 text-blue-900 leading-7">
+                    <a href="https://omobude-praise.vercel.app" target="blank">praise profilo</a>
+                </p>
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">html</span>
+                       <span class="rounded-full bg-slate-800 px-3 py-1 text-sm">css</span>
+       
+                   
+                </div>
+              </div>
+
+
+           
             </div>
             </div>
 
