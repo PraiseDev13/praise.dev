@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import pic from '../assets/pic.PNG'
+import pic from '../assets/pic1.PNG'
 function Home () {
 
     
