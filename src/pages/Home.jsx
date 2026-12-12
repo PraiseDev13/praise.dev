@@ -22,7 +22,7 @@ function Home () {
 
         </div>
    <h1 class="mt-8 text-4xl md:text-4xl font-extrabold text-white">
-           My name is  praise omobude
+           My name is  praise 
         </h1>
 
     
